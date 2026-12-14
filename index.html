@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>&amp;matcha · matcha, reimagined</title>
+  <meta name="description" content="&amp;matcha: ceremonial-grade matcha with a fresh, playful spin. A Wix Headless storefront." />
+  <link rel="icon" href="assets/bowl.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="&amp;matcha home"><img src="assets/logo.png" alt="&amp;matcha" /></a>
+    <nav aria-label="Main">
+      <a href="#/">Home</a>
+      <a href="#/shop">Shop</a>
+      <a href="#/story">Our story</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-haspopup="dialog" aria-controls="cart">
+      <span>Cart</span> <span class="count" id="cartCount" aria-label="items in cart">0</span>
+    </button>
+  </header>
+
+  <div id="notice" class="notice" role="status" hidden></div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <aside id="cart" class="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="cart-panel">
+      <div class="cart-head">
+        <h2 id="cartTitle">Your cart</h2>
+        <button class="icon-btn" id="cartClose" aria-label="Close cart">×</button>
+      </div>
+      <div id="cartBody" class="cart-body"></div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <img src="assets/bowl.png" alt="" width="44" height="44" />
+    <p class="thanks">Thank you so Matcha!</p>
+    <p class="small">&amp;matcha is a concept brand designed by Eva Razilov. This storefront is a demo built on
+      <a href="https://dev.wix.com/docs/go-headless" target="_blank" rel="noopener">Wix Headless</a>:
+      products, cart and checkout come from Wix; the site itself is plain HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
