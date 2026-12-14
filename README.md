@@ -2,9 +2,11 @@
 
 A small storefront for **&matcha**, a concept matcha brand I designed (logo, colours, packaging, pattern). The products, cart and checkout run on **Wix Headless**. The site itself is plain HTML, CSS and JavaScript, with **no build step and no dependencies to install**.
 
-**Live site:** _(added after deploy)_
+**Live site:** https://evarazilov159-art.github.io/matcha-wix-headless/
 
-![&matcha home page](docs/home.png)
+Browse the catalog, add to cart and continue to the Wix-hosted checkout. The demo store has no payment provider connected, so checkout stops at *"We can't accept online payments"*. Connecting one in the Wix dashboard is all a real store would need.
+
+![&matcha home page, live on Wix data](docs/home.png)
 
 ## How it works
 

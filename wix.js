@@ -59,11 +59,14 @@ function imageUrl(img) {
   try { return sdk.media.getImageUrl(img).url; } catch { return ''; }
 }
 
+// Wix descriptions can contain HTML (<p>, <br>), so render them as plain text.
+const plainText = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+
 const fromV3 = (p) => ({
   id: p._id,
   slug: p.slug,
   name: p.name,
-  description: p.plainDescription || '',
+  description: plainText(p.plainDescription || p.description),
   price: p.actualPriceRange?.minValue?.formattedAmount
     || (p.actualPriceRange?.minValue?.amount ? `${p.actualPriceRange.minValue.amount} ${p.currency || ''}`.trim() : ''),
   image: imageUrl(p.media?.main?.image || p.media?.main),
@@ -74,7 +77,7 @@ const fromV1 = (p) => ({
   id: p._id,
   slug: p.slug,
   name: p.name,
-  description: (p.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+  description: plainText(p.description),
   price: p.priceData?.formatted?.discountedPrice || p.priceData?.formatted?.price || '',
   image: imageUrl(p.media?.mainMedia?.image),
 });
