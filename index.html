@@ -3,26 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>&amp;matcha · ceremonial matcha, over ice</title>
-  <meta name="description" content="&amp;matcha: ceremonial-grade matcha, stone-ground in Kyoto. A Wix Headless storefront." />
-  <link rel="icon" href="assets/bowl-dark.png" />
+  <title>&amp;matcha · matcha, over ice</title>
+  <meta name="description" content="&amp;matcha: ceremonial-grade matcha from Kyoto, made for ice. A Wix Headless storefront." />
+  <link rel="icon" href="assets/bowl.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/iced-hero.jpg" />
   <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <div class="announce">Ceremonial grade <span>·</span> Stone-ground in Kyoto <span>·</span> A demo store on Wix Headless</div>
+  <div class="announce">Ceremonial grade · Stone-ground in Kyoto · Best over ice</div>
 
   <header class="topbar">
+    <a href="#/" class="brand" aria-label="&amp;matcha home">
+      <img class="logo-light" src="assets/logo-white.png" alt="&amp;matcha" />
+      <img class="logo-dark" src="assets/logo.png" alt="" aria-hidden="true" />
+    </a>
     <nav aria-label="Main">
+      <a href="#/">Home</a>
       <a href="#/shop">Shop</a>
-      <a href="#/ritual">Ritual</a>
-      <a href="#/story">Story</a>
+      <a href="#/playlists">Playlists</a>
+      <a href="#/story">Our story</a>
     </nav>
-    <a href="#/" class="brand" aria-label="&amp;matcha home"><img class="logo-dark" src="assets/logo-dark.png" alt="&amp;matcha" /><img class="logo-cream" src="assets/logo-cream.png" alt="" /></a>
     <button class="cart-btn" id="cartBtn" aria-haspopup="dialog" aria-controls="cart">
       Bag <span class="count" id="cartCount" aria-label="items in bag">0</span>
     </button>
@@ -44,14 +49,16 @@
 
   <footer class="footer">
     <div class="footer-top">
-      <img src="assets/logo-cream.png" alt="&amp;matcha" class="footer-logo" />
-      <p class="footer-tag">Thank you so matcha.</p>
+      <img class="footer-logo" src="assets/logo-white.png" alt="&amp;matcha" />
+      <p class="footer-line">Good energy, over ice.</p>
     </div>
     <div class="footer-cols">
-      <div><h4>Shop</h4><a href="#/shop">All matcha</a><a href="#/product/matcha-essentials-kit">Essentials Kit</a></div>
-      <div><h4>Learn</h4><a href="#/ritual">The ritual</a><a href="#/story">Our story</a></div>
-      <div><h4>About this site</h4><p>&amp;matcha is a concept brand designed by Eva Razilov. Products, bag and checkout run on <a href="https://dev.wix.com/docs/go-headless" target="_blank" rel="noopener">Wix Headless</a>; the storefront is plain HTML, CSS and JavaScript.</p></div>
+      <div><h4>Shop</h4><a href="#/shop">All products</a><a href="#/product/the-matcha-essentials-kit">Essentials Kit</a></div>
+      <div><h4>Listen</h4><a href="#/playlists">Morning matcha</a><a href="#/playlists?moody">Moody matcha</a></div>
+      <div><h4>About</h4><a href="#/story">Our story</a><a href="https://github.com/evarazilov159-art/matcha-wix-headless" target="_blank" rel="noopener">How it’s built</a></div>
     </div>
+    <p class="small">&amp;matcha is a concept brand designed by Eva Razilov. This storefront is a demo on
+      <a href="https://dev.wix.com/docs/go-headless" target="_blank" rel="noopener">Wix Headless</a>: products, bag and checkout run on Wix; the site is plain HTML, CSS and JavaScript.</p>
   </footer>
 
   <script type="module" src="app.js?v=3"></script>

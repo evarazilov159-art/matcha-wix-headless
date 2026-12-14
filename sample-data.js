@@ -2,6 +2,11 @@
 // The real store loads the same four products from Wix Stores.
 export const SAMPLE_PRODUCTS = [
   {
+    id: 'sample-kit', slug: 'the-matcha-essentials-kit', name: 'The &matcha Essentials Kit',
+    description: 'Everything for the ritual in one bamboo box: a 30 g tin of ceremonial matcha, a hand-tied bamboo chasen, a speckled ceramic bowl, a fine sifter and a bamboo scoop.',
+    price: '₪289.00', amount: 289, image: 'product-images/kit.jpg',
+  },
+  {
     id: 'sample-kit', slug: 'matcha-essentials-kit', name: 'Matcha Essentials Kit',
     description: 'Everything for the ritual in one bamboo box: our ceremonial matcha tin, a chasen on its stand, a blush glass pouring bowl, a fine sifter and a bamboo chashaku.',
     price: '₪249.00', amount: 249, image: 'product-images/essentials-kit.jpg',
