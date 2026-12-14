@@ -7,5 +7,5 @@
 // visitors do what a site visitor can do: browse products, manage their own cart
 // and reach Wix checkout. No secret ever goes in this file.
 //
-// Leave it empty to run in preview mode with built-in sample products.
-export const WIX_CLIENT_ID = '';
+// Set it to '' to run in preview mode with built-in sample products.
+export const WIX_CLIENT_ID = 'fef83859-8d3c-4063-82ca-4af5b2f98d8b';
