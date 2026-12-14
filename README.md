@@ -41,21 +41,21 @@ python3 -m http.server 8000      # or: npx serve
 
 **Deploy:** it's a static site, so GitHub Pages works out of the box (**Settings → Pages → Deploy from branch `main`**).
 
-## Motion and extras
-- **Iced matcha glass**, drawn in SVG and animated with CSS: a moving wave, bobbing ice cubes, rising bubbles and condensation. It tilts toward the mouse.
-- **Scroll-driven pour:** the glass fills as you scroll through *Whisk → Pour → Ice*.
-- **Chasen (whisk) cursor** with a matcha-powder trail and a splash on click. This is mouse-only.
-- Scroll reveals, a marquee, 3D card tilt with glare, fly-to-cart, and a sliding cart drawer.
+## Design and motion
+- **Editorial look:** cream paper, deep matcha ink and a blush accent, set in Cormorant Garamond with Inter.
+- **Iced matcha, live:** the hero and the ritual section use an original WebGL shader (`ice.js`) showing ice cubes in milky matcha, with wet rims, froth and bubbles. They drift slowly and follow the mouse. If WebGL isn't available, a still image is shown instead.
+- **Chasen cursor** with a fine matcha-powder trail. This is mouse-only.
+- Line-by-line headline reveals, scroll reveals, a marquee, quick "Add to bag" on cards, fly-to-bag, and a sliding bag drawer.
 - **Music, opt-in:** *Show Me How* by Men I Trust plays through SoundCloud's official embed of the band's own upload. Nothing loads until the visitor clicks the player.
 - All motion switches off under `prefers-reduced-motion`.
-
-Files: `fx.js` (motion), `music.js` (player).
+- The **Essentials Kit** product image is an original illustration I made in SVG for this store.
 
 ## Project layout
 ```
 index.html       page shell, header, cart drawer, footer
 app.js           hash router and views: home, shop, product, story, thank-you
-fx.js            animations: glass, reveals, tilt, pour, fly-to-cart, whisk cursor
+fx.js            reveals, fly-to-bag, whisk cursor
+ice.js           WebGL iced-matcha texture
 music.js         opt-in SoundCloud player
 wix.js           Wix SDK client, product/cart/checkout calls, data mapping
 config.js        WIX_CLIENT_ID (public)

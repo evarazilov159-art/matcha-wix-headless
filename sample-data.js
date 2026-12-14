@@ -2,6 +2,11 @@
 // The real store loads the same four products from Wix Stores.
 export const SAMPLE_PRODUCTS = [
   {
+    id: 'sample-kit', slug: 'matcha-essentials-kit', name: 'Matcha Essentials Kit',
+    description: 'Everything for the ritual in one bamboo box: our ceremonial matcha tin, a chasen on its stand, a blush glass pouring bowl, a fine sifter and a bamboo chashaku.',
+    price: '₪249.00', amount: 249, image: 'product-images/essentials-kit.jpg',
+  },
+  {
     id: 'sample-tin', slug: 'ceremonial-grade-matcha', name: 'Ceremonial Grade Matcha',
     description: 'Stone-ground ceremonial-grade matcha from Kyoto, in our signature tin. Smooth, bright and naturally sweet: whisk it straight or pour it over milk.',
     price: '₪89.00', amount: 89, image: 'product-images/tin.jpg',
