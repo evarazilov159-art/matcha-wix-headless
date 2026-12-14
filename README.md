@@ -42,28 +42,29 @@ python3 -m http.server 8000      # or: npx serve
 **Deploy:** it's a static site, so GitHub Pages works out of the box (**Settings → Pages → Deploy from branch `main`**).
 
 ## Design and motion
-- **Editorial look:** cream paper, deep matcha ink and a blush accent, set in Cormorant Garamond with Inter.
-- **Iced matcha, live:** the hero and the ritual section use an original WebGL shader (`ice.js`) showing ice cubes in milky matcha, with wet rims, froth and bubbles. They drift slowly and follow the mouse. If WebGL isn't available, a still image is shown instead.
-- **Chasen cursor** with a fine matcha-powder trail. This is mouse-only.
-- Line-by-line headline reveals, scroll reveals, a marquee, quick "Add to bag" on cards, fly-to-bag, and a sliding bag drawer.
-- **Music, opt-in:** *Show Me How* by Men I Trust plays through SoundCloud's official embed of the band's own upload. Nothing loads until the visitor clicks the player.
+
+- **Editorial look:** cream paper, deep matcha ink, sage and blush, set in Cormorant Garamond with Manrope.
+- **Iced matcha imagery:** full-bleed close-ups of ice in milky matcha (original generated images in `assets/img/`), with a slow zoom, mouse parallax and a light layer of rising bubbles.
+- **Playlists tab:** "Our morning matcha playlist" (the default) and "Our moody matcha playlist", ten songs each. They play through Spotify's official embed in a player dock that stays open while you browse. Logged-in Spotify listeners hear full songs; everyone else hears 30-second previews.
+- **Chasen cursor** with a fine matcha-powder trail (mouse only).
+- Word-by-word headline reveals, scroll reveals, a marquee, card tilt, fly-to-bag and a sliding bag drawer.
 - All motion switches off under `prefers-reduced-motion`.
-- The **Essentials Kit** product image is an original illustration I made in SVG for this store.
+- The Essentials Kit product image is an original SVG illustration made for this store.
 
 ## Project layout
+
 ```
-index.html       page shell, header, cart drawer, footer
-app.js           hash router and views: home, shop, product, story, thank-you
-fx.js            reveals, fly-to-bag, whisk cursor
-ice.js           WebGL iced-matcha texture
-music.js         opt-in SoundCloud player
-wix.js           Wix SDK client, product/cart/checkout calls, data mapping
-config.js        WIX_CLIENT_ID (public)
-sample-data.js   products for preview mode
-styles.css       brand styles (El Messiri, &matcha greens and blush)
-assets/          logo, bowl mark, pattern (from the brand book)
-product-images/  product photos for the Wix catalog (packaging mockups)
+index.html        page shell, header, bag drawer, footer
+app.js            hash router and views: home, shop, product, playlists, story, thank-you
+fx.js             reveals, hero parallax and bubbles, fly-to-bag, whisk cursor
+playlists.js      the two playlists and the Spotify player dock
+wix.js            Wix SDK client, product/cart/checkout calls, data mapping
+config.js         WIX_CLIENT_ID (public)
+sample-data.js    products for preview mode
+styles.css        styles
+assets/           logo, bowl mark, pattern, iced matcha images
+product-images/   product images for the Wix catalog
 ```
 
 ## Credits
-Brand identity, logo and packaging design: **Eva Razilov**. Packaging is shown on mockup templates. Font: [El Messiri](https://fonts.google.com/specimen/El+Messiri) (SIL Open Font License).
+Brand identity, logo and packaging design: **Eva Razilov**. Packaging is shown on mockup templates. Fonts: Cormorant Garamond and Manrope (SIL Open Font License). Music streams from Spotify; no audio is hosted here.
