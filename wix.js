@@ -60,7 +60,11 @@ function imageUrl(img) {
 }
 
 // Wix descriptions can contain HTML (<p>, <br>), so render them as plain text.
-const plainText = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const plainText = (html) => String(html || '')
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/&amp;/g, '&')
+  .replace(/\s+/g, ' ').trim();
 
 const fromV3 = (p) => ({
   id: p._id,
